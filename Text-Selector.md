@@ -15,3 +15,5 @@ The Text Selector has two sizes: standard and large. The standard size is typica
 Individual Text Selectors can have a fixed width of 100px, or they may hug contents with 12px of left & right padding and 6px of top & bottom padding.
 
 Text Selectors should follow the [KDS color system style grid](https://design.kroger.com/foundations/style-grid), including `prominent`, `subtle` and `alternate` kinds. However, only `fill` and `border` variants should be available.
+
+Text Selectors may be used in an inverse presentation when used on a sufficiently dark background.
