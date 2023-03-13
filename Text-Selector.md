@@ -17,3 +17,13 @@ Individual Text Selectors can have a fixed width of 100px, or they may hug conte
 Text Selectors should follow the [KDS color system style grid](https://design.kroger.com/foundations/style-grid), including `prominent`, `subtle` and `alternate` kinds. However, only `border` variants should be available for an unselected state, and `fill` variants for a selected state.
 
 Text Selectors may be used in an inverse presentation when used on a sufficiently dark background.
+
+## Content Considerations
+
+## Interactive Considerations
+
+## Accessibility Considerations
+
+## Additional Functionality
+
+## Platform Differences
