@@ -2,4 +2,4 @@ title: "Text Selector" info: 'SENTENCE HERE' slug: "/components/text-selector" i
 
 ## Overview
 
-![image](https://user-images.githubusercontent.com/103776594/224790734-0ed6ce54-9ee1-41d5-89c6-f12180b199cf.png)
+<img width="687" alt="image" src="https://user-images.githubusercontent.com/103776594/224791819-8da929ea-583a-4688-a2d4-73eee8359e68.png">
