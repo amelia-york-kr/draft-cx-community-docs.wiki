@@ -49,7 +49,7 @@ Users can still select unavailable variants. When selected, unavailable variants
 
 ## Accessibility Considerations
 
-When selecting an unavailable variant, screen readers should include "Option unavailable" in the label.
+When selecting or focusing on an unavailable variant, screen readers should include "Option unavailable" in the accessibility label.
 
 ## Additional Functionality
 
