@@ -20,7 +20,14 @@ Text Selectors may be used in an inverse presentation when used on a sufficientl
 
 ## Content Considerations
 
+The Text Selector should only contain text. This text does not truncate, with the container growing in width for the standard variant and wrapping to additional lines within the fixed width variant. The user may also use a line break to push text to a second line.
+
 ## Interactive Considerations
+
+Users can still select unavailable variants. When selected, unavailable variants show a thicker border and display a callout inline message that says "This selection is unavailable. Please choose another option." This is the default error, but the user may override this error text.
+
+![image](https://user-images.githubusercontent.com/103776594/225039177-c00b85f5-72d2-4702-a244-c1c5c825faf8.png)
+
 
 ## Accessibility Considerations
 
