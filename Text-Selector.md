@@ -26,6 +26,8 @@ Text Selectors should follow the [KDS color system style grid](https://design.kr
 
 Text Selectors may be used in an inverse presentation when used on a sufficiently dark background.
 
+An unavailable selector is reduced to 40% opacity and has a strikethrough.
+
 ## Content Considerations
 
 The Text Selector should only contain text. This text does not truncate, with the container growing in width for the standard variant and wrapping to additional lines within the fixed width variant. The user may also use a line break to push text to a second line.
