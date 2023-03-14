@@ -24,6 +24,15 @@ Individual Text Selectors can have a fixed width of 6rem, or they may hug conten
 
 When displayed in a group, there should be 8px (0.5rem) of spacing between each selector.
 
+The user has the option to truncate longer lists of options to four, with additional selectors hidden behind a tertiary "See more" button. The text of this button can be set by the user.
+
+![image](https://user-images.githubusercontent.com/103776594/225107786-8a0842f6-5eaa-4c3d-b76b-10c83b101030.png)
+
+The button changes to "See less" when expanded.
+
+![image](https://user-images.githubusercontent.com/103776594/225107917-96b40377-80a3-489f-9544-782333bdf5ed.png)
+
+
 Text Selectors should follow the [KDS color system style grid](https://design.kroger.com/foundations/style-grid), including `prominent`, `subtle` and `alternate` kinds. However, only `border` variants should be available for an unselected state, and `fill` variants for a selected state. The palette can be customized.
 
 Text Selectors may be used in an inverse presentation when used on a sufficiently dark background.
