@@ -34,3 +34,5 @@ Users can still select unavailable variants. When selected, unavailable variants
 ## Additional Functionality
 
 ## Platform Differences
+
+On native and mobile web, the user should have the option to change the Text Selectors to scroll on swipe (default behavior), or to wrap to more than one line. Scrolling Text Selectors will most commonly be used on product pages, while stacked selectors are used for search and filtering.
