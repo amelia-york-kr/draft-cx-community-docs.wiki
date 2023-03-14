@@ -53,6 +53,14 @@ Users can still select unavailable variants. When selected, unavailable variants
 
 When selecting or focusing on an unavailable variant, screen readers should include "Option unavailable" in the accessibility label.
 
+### Relevant WCAG Success Criterion
+
+[1.1.1: Non-text Content](https://www.w3.org/WAI/WCAG21/quickref/#non-text-content)
+[2.1.1: Keyboard](https://www.w3.org/WAI/WCAG21/quickref/#keyboard)
+[2.4.6: Focus Visible](https://www.w3.org/WAI/WCAG21/quickref/#focus-visible)
+[3.3.2 Labels or Instructions](https://www.w3.org/WAI/WCAG21/quickref/#labels-or-instructions)
+[4.1.2: Name, Role, Value](https://www.w3.org/WAI/WCAG21/quickref/#name-role-value)
+
 ## Additional Functionality
 
 ## Platform Differences
