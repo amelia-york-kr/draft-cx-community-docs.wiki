@@ -8,9 +8,9 @@ The Variant Selector - Text is a group of tag-style, bordered labels, offering a
 
 ### See it in Figma
 
-[CX - Web](https://www.figma.com/file/gLZ4t6KJ4HZeyDHEJTjNZ5/CX---Web?node-id=166%3A4580&t=WVNw1Kl2hH1OkkDM-4)
-[CX - Android](https://www.figma.com/file/qLagAZ1A0JeO07ZIVF7d5f/CX---Android?node-id=744%3A7764&t=IkG3xluk1tqQthgz-4)
-[CX - iOS](https://www.figma.com/file/d7whp6VLQQSVo1h9WYCQkW/CX---iOS?node-id=916%3A6131&t=fxnZP621e9aVFTE2-4)
+* [CX - Web](https://www.figma.com/file/gLZ4t6KJ4HZeyDHEJTjNZ5/CX---Web?node-id=166%3A4580&t=WVNw1Kl2hH1OkkDM-4)
+* [CX - Android](https://www.figma.com/file/qLagAZ1A0JeO07ZIVF7d5f/CX---Android?node-id=744%3A7764&t=IkG3xluk1tqQthgz-4)
+* [CX - iOS](https://www.figma.com/file/d7whp6VLQQSVo1h9WYCQkW/CX---iOS?node-id=916%3A6131&t=fxnZP621e9aVFTE2-4)
 
 ## Visual Considerations
 
