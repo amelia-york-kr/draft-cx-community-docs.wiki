@@ -22,6 +22,8 @@ Individual Text Selectors can have a fixed width of 6rem, or they may hug conten
   * Left & Right Padding: 12px (0.75rem) 
   * Top & Bottom Padding: 12px (0.75rem)
 
+When displayed in a group, there should be 8px (0.5rem) of spacing between each selector.
+
 Text Selectors should follow the [KDS color system style grid](https://design.kroger.com/foundations/style-grid), including `prominent`, `subtle` and `alternate` kinds. However, only `border` variants should be available for an unselected state, and `fill` variants for a selected state. The palette can be customized.
 
 Text Selectors may be used in an inverse presentation when used on a sufficiently dark background.
