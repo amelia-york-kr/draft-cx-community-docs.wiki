@@ -22,7 +22,7 @@ Individual Text Selectors can have a fixed width of 6rem, or they may hug conten
   * Left & Right Padding: 12px (0.75rem) 
   * Top & Bottom Padding: 12px (0.75rem)
 
-Text Selectors should follow the [KDS color system style grid](https://design.kroger.com/foundations/style-grid), including `prominent`, `subtle` and `alternate` kinds. However, only `border` variants should be available for an unselected state, and `fill` variants for a selected state.
+Text Selectors should follow the [KDS color system style grid](https://design.kroger.com/foundations/style-grid), including `prominent`, `subtle` and `alternate` kinds. However, only `border` variants should be available for an unselected state, and `fill` variants for a selected state. The palette can be customized.
 
 Text Selectors may be used in an inverse presentation when used on a sufficiently dark background.
 
@@ -30,14 +30,15 @@ An unavailable selector is reduced to 40% opacity and has a strikethrough.
 
 ## Content Considerations
 
-The Text Selector should only contain text. This text does not truncate, with the container growing in width for the standard variant and wrapping to additional lines within the fixed width variant. The user may also use a line break to push text to a second line.
+The Text Selector should only contain text. This text does not truncate, with the container increasing in width for the standard variant and wrapping to additional lines within the fixed width variant. The user may also use a line break to push text to a second line.
+
+The group label is optional. When the label is enabled, the selection text appears after the label's colon. For example, if the label is "**Color:**" and the user selects Blue, the label appears as "**Color:** Blue"
 
 ## Interactive Considerations
 
 Users can still select unavailable variants. When selected, unavailable variants show a thicker border and display a callout inline message that says "This selection is unavailable. Please choose another option." This is the default error, but the user may override this error text.
 
 ![image](https://user-images.githubusercontent.com/103776594/225039177-c00b85f5-72d2-4702-a244-c1c5c825faf8.png)
-
 
 ## Accessibility Considerations
 
