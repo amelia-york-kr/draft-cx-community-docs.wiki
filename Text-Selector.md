@@ -43,7 +43,9 @@ This component has the following interaction states:
 * Unavailable (40% opacity, strikethrough)
 * Selected unavailable (40% opacity, strikethrough, 2px/0.125rem border)
 
-Users can still select unavailable variants. When selected, unavailable variants show a thicker border and display a callout inline message that says "This selection is unavailable. Please choose another option." This is the default error, but the user may provide custom error text.
+Only one option can be selected at a time.
+
+Users can still select unavailable variants. When selected, unavailable variants show a thicker border and display a callout inline message that says "This selection is unavailable. Please choose another option." This is the default error, but the user may provide custom error text. The Add to Cart button is also replaced with "Item Unavailable" when an unavailable variant is selected.
 
 ![image](https://user-images.githubusercontent.com/103776594/225039177-c00b85f5-72d2-4702-a244-c1c5c825faf8.png)
 
