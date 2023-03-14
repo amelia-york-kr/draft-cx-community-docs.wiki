@@ -15,12 +15,12 @@ The Text Selector has two sizes: standard and large. The standard size is typica
 Individual Text Selectors can have a fixed width of 6rem, or they may hug contents with the following dimensions:
 
 * Standard: 
-> Left & Right Padding: 12px (0.75rem) 
-> Top & Bottom Padding: 6px (0.375rem)
+* * Left & Right Padding: 12px (0.75rem) 
+* * Top & Bottom Padding: 6px (0.375rem)
 
 * Large: 
-> Left & Right Padding: 12px (0.75rem) 
-> Top & Bottom Padding: 12px (0.75rem)
+* * Left & Right Padding: 12px (0.75rem) 
+* * Top & Bottom Padding: 12px (0.75rem)
 
 Text Selectors should follow the [KDS color system style grid](https://design.kroger.com/foundations/style-grid), including `prominent`, `subtle` and `alternate` kinds. However, only `border` variants should be available for an unselected state, and `fill` variants for a selected state.
 
