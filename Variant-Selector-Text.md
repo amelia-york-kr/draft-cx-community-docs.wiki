@@ -1,4 +1,4 @@
-title: "Variant Selector Text" info: 'SENTENCE HERE' slug: "/components/variant-selector-text" implementationOf: "Variant Selector Text" navigation: "Components" topics: ["Components"] platform: "Design" technology: ["Design"] designSystemVersion: "1.0.0" communities: ["All"] related: [ ["Variant Selector Swatch", "/components/variant-selector-swatch"], ["Color", "/foundations/color"], ]
+title: "Variant Selector Text" info: 'Variant Selector Tag provides a text-based single selection between multiple options.' slug: "/components/variant-selector-text" implementationOf: "Variant Selector Text" navigation: "Components" topics: ["Components"] platform: "Design" technology: ["Design"] designSystemVersion: "1.0.0" communities: ["All"] related: [ ["Variant Selector Swatch", "/components/variant-selector-swatch"], ["Color", "/foundations/color"], ]
 
 ## Overview
 
